@@ -1,0 +1,46 @@
+# ─────────────────────────────────────────────────────────────────────────────
+# Central path registry for the AK LSTM streamflow project.
+# Shared INPUTS live in the group area and are read-only — never written to.
+# Project OUTPUTS are derived and written under project_root/data/.
+# All code resolves paths through this file; nothing is hardcoded elsewhere.
+# ─────────────────────────────────────────────────────────────────────────────
+
+group_root:   /uufs/chpc.utah.edu/common/home/johnsonrc-group1
+project_root: /uufs/chpc.utah.edu/common/home/johnsonrc-group1/Meyer/ak_lstm
+
+# --- Shared INPUTS (read-only) ----------------------------------------------
+inputs:
+  # NHM Alaska geospatial fabric (HUC-19) — authoritative hydrofabric
+  nhm_fabric_gpkg: ${group_root}/alaska_spatial/nhm_geospatial_fabric/NHM_19.gpkg
+
+  # HUC region boundaries (define the study domain)
+  huc6_boundaries:  ${group_root}/alaska_spatial/study_huc6_boundaries.geojson
+  huc10_boundaries: ${group_root}/alaska_spatial/study_huc10_boundaries.geojson
+
+  # ERA5-Land forcing (download target — shared, expensive)
+  era5_east:  ${group_root}/alaska_forcing/era5_cds
+  era5_west:  ${group_root}/alaska_forcing/era5_cds_west
+  era5_north: ${group_root}/alaska_forcing/era5_cds_north
+
+  # CARAVAN global training data (unified, all subdatasets)
+  caravan_root: ${group_root}/CARAVAN/caravan_unified
+
+  # AKDOT access layers (ADCP candidate siting)
+  akdot_bridges: ${group_root}/alaska_spatial/Bridges_AKDOT_-2146383288114879642.gpkg
+  akdot_roads:   ${group_root}/alaska_spatial/Roads_AKDOT_6337843838408949553.gpkg
+
+  # NWS/APRFC i-gage master (operational status — authoritative)
+  igage_master: ${project_root}/data/spatial/NWS_RiverGageMASTER_abridged_20260304.xlsx
+
+# --- Project OUTPUTS (derived, written here) --------------------------------
+data:
+  root:        ${project_root}/data
+  spatial:     ${project_root}/data/spatial
+  streamflow:  ${project_root}/data/streamflow
+  forcing:     ${project_root}/data/forcing_era5land
+  attributes:  ${project_root}/data/attributes
+  basin_lists: ${project_root}/data/basin_lists
+  diagnostics: ${project_root}/data/diagnostics
+
+runs: ${project_root}/runs
+logs: ${project_root}/logs

@@ -1,0 +1,45 @@
+# Data — derived locally, never committed (lives on CHPC, pointed at via config)
+data/
+runs/
+logs/
+figures/
+
+# Large geospatial / scientific binaries
+*.nc
+*.nc4
+*.zarr
+*.gpkg
+*.shp
+*.shx
+*.dbf
+*.prj
+*.cpg
+*.parquet
+*.pt
+*.pth
+*.h5
+*.hdf5
+
+# Notebook cruft
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+env/
+
+# OS / editor
+.DS_Store
+.vscode/
+*.swp
+
+# SLURM logs
+slurm-*.out
+*.log
+
+# Secrets (CDS API keys, tokens)
+.cdsapirc
+.env

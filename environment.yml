@@ -1,0 +1,27 @@
+name: ak_lstm
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - numpy
+  - pandas
+  - geopandas
+  - shapely
+  - fiona
+  - pyproj
+  - rasterio
+  - xarray
+  - netcdf4
+  - dask
+  - scikit-learn
+  - scipy
+  - matplotlib
+  - seaborn
+  - jupyterlab
+  - pyyaml
+  - tqdm
+  - pip
+  - pip:
+      - dataretrieval
+      - neuralhydrology
+      - captum
