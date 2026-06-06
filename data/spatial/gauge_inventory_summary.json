@@ -1,0 +1,21 @@
+{
+  "total_nodes": 143,
+  "usgs_discharge": 105,
+  "igage_stage": 32,
+  "linked_usgs_igage": 6,
+  "usgs_with_discharge": 110,
+  "usgs_active_2026": 44,
+  "domain": "maritime (South Central + Southeast)",
+  "dropped": {
+    "unsnappable_fabric": [
+      "AKLA2",
+      "STRA2"
+    ],
+    "tidal_no_drainage": [
+      "NLSA2"
+    ],
+    "active_usgs_duplicate": 1,
+    "interior_excluded": 29
+  },
+  "provenance": "NHM poi snapping (USGS) + nearest-segment with distance QC (i-gages); domain membership via drains_maritime; NWIS POR pulled 2026-06-05"
+}
