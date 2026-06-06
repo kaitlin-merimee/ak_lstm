@@ -1,0 +1,34 @@
+{
+  "name": "AK maritime core (South Central + Southeast)",
+  "defined_by": "NHM segments draining to a Gulf-of-Alaska/Pacific terminal outlet; terminals classified by maritime HUC domain membership (2 km coastal buffer)",
+  "core_huc6": {
+    "190101": "Southern Southeast Alaska",
+    "190102": "Central Southeast Alaska",
+    "190103": "Northern Southeast Alaska",
+    "190104": "Gulf of Alaska",
+    "190105": "Icy Strait-Chatham Strait",
+    "190201": "Copper River",
+    "190202": "Prince William Sound",
+    "190203": "Kenai Peninsula",
+    "190204": "Knik Arm",
+    "190205": "Susitna River",
+    "190206": "Western Cook Inlet",
+    "190207": "Kodiak-Shelikof"
+  },
+  "excluded_huc6": {
+    "190301": "Aleutian Islands \u2014 western AK, outside SC/SE scope",
+    "190302": "Kvichak-Port Heiden \u2014 Bristol Bay, 0 operational i-gages",
+    "190303": "Nushagak River \u2014 Bristol Bay, outside scope",
+    "190304": "Upper Kuskokwim River \u2014 western AK, 1 operational i-gage",
+    "190305": "Lower Kuskokwim River \u2014 western AK, outside scope",
+    "190704": "White River-Yukon \u2014 continental interior (OOD candidate)",
+    "190705": "Fortymile River-Yukon \u2014 continental interior (OOD candidate)"
+  },
+  "n_fabric_catchments": 7434,
+  "n_maritime_terminals": 1004,
+  "n_total_terminals": 2142,
+  "cross_check_huc_membership": 7441,
+  "fabric_source": "/uufs/chpc.utah.edu/common/home/johnsonrc-group1/alaska_spatial/nhm_geospatial_fabric/NHM_19.gpkg",
+  "node_selection": "drains to maritime terminal outlet (watershed-integrity preserving)",
+  "trans_boundary_note": "includes Canadian headwaters of south-draining rivers (Taku, Stikine, Alsek)"
+}
