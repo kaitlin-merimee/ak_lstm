@@ -43,3 +43,39 @@ slurm-*.out
 # Secrets (CDS API keys, tokens)
 .cdsapirc
 .env
+
+# --- data bulk (regenerable; never commit) ---
+data/diagnostics/dem_cache/          # ~3.5GB DEM tiles (re-pullable via py3dep)
+data/diagnostics/contributing_area/  # 104 QA PNGs (regenerable)
+data/diagnostics/*.png               # snapqa pages
+data/swot/sword/*.zip                # SWORD bundles
+data/swot/sword/gpkg/                # SWORD NA intermediate
+data/swot/SWOT-OpenToolkit/          # cloned 3rd-party repo (git clone to restore)
+
+# data formats — bulk geo, keep code not data
+data/**/*.tif
+data/**/*.gpkg
+data/**/*.parquet
+data/gis_exports/*.gdb/
+data/gis_exports/field_shapefiles/
+data/gis_exports/Roads_AKDOT_*.gpkg
+data/gis_exports/Bridges_AKDOT_*.gpkg
+EOF\
+
+# --- regenerable bulk only (size-based; small inputs stay tracked) ---
+data/diagnostics/dem_cache/
+data/diagnostics/contributing_area/
+data/diagnostics/*.png
+data/swot/sword/*.zip
+data/swot/sword/gpkg/
+data/swot/SWOT-OpenToolkit/
+data/swot/sword/ak_sword_reaches_v17b.gpkg
+data/spatial/core_domain_catchments.gpkg
+data/gis_exports/*.gdb/
+data/gis_exports/Roads_AKDOT_*.gpkg
+data/gis_exports/Bridges_AKDOT_*.gpkg
+data/gis_exports/ak_lstm_field_gis.gpkg
+cache/
+data/
+!data/spatial/domain_definition.json
+!data/spatial/gauge_inventory_summary.json
