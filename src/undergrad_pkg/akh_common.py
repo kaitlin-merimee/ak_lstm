@@ -72,7 +72,7 @@ def pick(df, cands, label, required=True):
             return low[c.lower()]
     if required:
         sys.exit(f"[ERROR] no column for '{label}' among {list(cands)}.\nColumns present: {list(df.columns)}\n"
-                 f"Run 00_inspect_inputs.py and tell Claude the right name.")
+                 f"Run 00_inspect_inputs.py to find the right column name.")
     return None
 
 def read_csv_ids(path, id_cands=("usgs_site_no", "site_no", "gauge_id", "basin_id", "site_id", "usgs_id")):

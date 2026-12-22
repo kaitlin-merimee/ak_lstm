@@ -65,7 +65,7 @@ for f in cands:
 need = min(10, max(1, int(0.2 * len(our_sites))))
 if best is None or best[0] < need:
     sys.exit(f"\n[STOP] best site-id match is only {best[0] if best else 0} gauges - this is probably not the right file, or the id field is\n"
-             "named oddly. Paste the printout above to Claude (or rerun with --id-field NAME).")
+             "named oddly. Check the printout above, then rerun with --id-field NAME.")
 n, f, lyr, idc, R = best
 print(f"\n[ok] using {f.name}{'/' + lyr if lyr else ''}, id field '{idc}', {n} matches")
 if R.crs is None: print("[WARN] no CRS in the file; assuming EPSG:4326"); R = R.set_crs(4326)
