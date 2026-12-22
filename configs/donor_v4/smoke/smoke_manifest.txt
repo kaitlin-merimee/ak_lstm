@@ -1,0 +1,1 @@
+/uufs/chpc.utah.edu/common/home/johnsonrc-group2/Meyer/ak_lstm/configs/donor_v4/smoke/strat_smoke.yml 1e-5

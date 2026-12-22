@@ -1,0 +1,16 @@
+base_run_dir: runs/bench_cudalstm_h1024_wd1e5_nse_v3_1707_172539
+finetune_modules:
+  - head
+  - lstm
+learning_rate:
+  0: 1e-05
+epochs: 8
+device: cuda:0
+train_basin_file: configs/folds/loo/train_15039900.txt
+validation_basin_file: configs/folds/loo/val_15039900.txt
+test_basin_file: configs/folds/loo/test_15039900.txt
+validate_every: 1
+save_weights_every: 1
+experiment_name: finetune_nse_v3_loo_15039900
+test_start_date: 01/10/2010
+test_end_date: 30/09/2015

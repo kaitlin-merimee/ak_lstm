@@ -1,0 +1,5 @@
+/uufs/chpc.utah.edu/common/home/johnsonrc-group2/Meyer/ak_lstm/configs/akonly/strat_sp5f01.yml 1e-5
+/uufs/chpc.utah.edu/common/home/johnsonrc-group2/Meyer/ak_lstm/configs/akonly/strat_sp5f02.yml 1e-5
+/uufs/chpc.utah.edu/common/home/johnsonrc-group2/Meyer/ak_lstm/configs/akonly/strat_sp5f03.yml 1e-5
+/uufs/chpc.utah.edu/common/home/johnsonrc-group2/Meyer/ak_lstm/configs/akonly/strat_sp5f04.yml 1e-5
+/uufs/chpc.utah.edu/common/home/johnsonrc-group2/Meyer/ak_lstm/configs/akonly/strat_sp5f05.yml 1e-5

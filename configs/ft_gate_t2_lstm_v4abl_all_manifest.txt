@@ -1,0 +1,3 @@
+configs/ft_gate_v4/t2_lstm/ft_t2_lstm_abl_c3_forecastable_2609_230547_alleligible_all.yml
+configs/ft_gate_v4/t2_lstm/ft_t2_lstm_abl_c3_nosoil_2709_020634_alleligible_all.yml
+configs/ft_gate_v4/t2_lstm/ft_t2_lstm_abl_c3_nosve_2709_072322_alleligible_all.yml

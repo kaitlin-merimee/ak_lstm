@@ -5,8 +5,8 @@
 # All code resolves paths through this file; nothing is hardcoded elsewhere.
 # ─────────────────────────────────────────────────────────────────────────────
 
-group_root:   /uufs/chpc.utah.edu/common/home/johnsonrc-group1
-project_root: /uufs/chpc.utah.edu/common/home/johnsonrc-group1/Meyer/ak_lstm
+group_root:   /uufs/chpc.utah.edu/common/home/johnsonrc-group2
+project_root: /uufs/chpc.utah.edu/common/home/johnsonrc-group2/Meyer/ak_lstm
 
 # --- Shared INPUTS (read-only) ----------------------------------------------
 inputs:

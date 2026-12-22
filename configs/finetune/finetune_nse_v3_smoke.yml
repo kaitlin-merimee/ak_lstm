@@ -1,0 +1,17 @@
+base_run_dir: runs/bench_cudalstm_h1024_wd1e5_nse_v3_1707_172539
+finetune_modules:
+  - head
+  - lstm
+learning_rate:
+  0: 5e-05
+epochs: 2
+max_updates_per_epoch: 30
+device: cpu
+train_basin_file: data/basin_lists/folds/smoke_ft_train.txt
+validation_basin_file: data/basin_lists/folds/smoke_ft_val.txt
+test_basin_file: data/basin_lists/folds/smoke_ft_test.txt
+validate_every: 1
+save_weights_every: 1
+experiment_name: finetune_nse_v3_smoke
+test_start_date: 01/10/2010
+test_end_date: 30/09/2015

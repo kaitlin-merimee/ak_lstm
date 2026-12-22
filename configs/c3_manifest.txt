@@ -1,0 +1,4 @@
+configs/c3/bench/bench_c3_ealstm_lb730.yml 1e-5
+configs/c3/bench/bench_c3_fconly_h1024_wd1e5_nse_v3.yml 1e-5
+configs/c3/bench/bench_c3_fcstatics_h1024_wd1e5_nse_v3.yml 1e-5
+configs/c3/bench/bench_c3_h1024_wd1e5_nse_v3.yml 1e-5

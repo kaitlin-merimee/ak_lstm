@@ -1,0 +1,13 @@
+base_run_dir: /uufs/chpc.utah.edu/common/home/johnsonrc-group2/Meyer/ak_lstm/runs/bench_c2_fconly_h1024_wd1e5_nse_v3_1209_025430
+finetune_modules:
+  - head
+  - lstm
+learning_rate:
+  0: 1e-05
+epochs: 8
+train_basin_file: /uufs/chpc.utah.edu/common/home/johnsonrc-group2/Meyer/ak_lstm/configs/folds/loo/train_15022000.txt
+validation_basin_file: /uufs/chpc.utah.edu/common/home/johnsonrc-group2/Meyer/ak_lstm/configs/folds/loo/val_15022000.txt
+test_basin_file: /uufs/chpc.utah.edu/common/home/johnsonrc-group2/Meyer/ak_lstm/configs/folds/loo/test_15022000.txt
+validate_every: 1
+save_weights_every: 1
+experiment_name: finetune_bench_c2_fconly_h1024_wd1e5_nse_v3_1209_025430_t2_lstm_loo_15022000

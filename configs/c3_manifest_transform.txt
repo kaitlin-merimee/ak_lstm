@@ -1,0 +1,2 @@
+configs/c3/ablation/abl_c3_logq.yml 1e-5
+configs/c3/ablation/abl_c3_sqrtq.yml 1e-5

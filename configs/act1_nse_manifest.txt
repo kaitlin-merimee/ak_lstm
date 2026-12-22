@@ -1,0 +1,9 @@
+configs/act1_nse/bench_nse_cudalstm_h256_wd1e5.yml 1e-5
+configs/act1_nse/bench_nse_cudalstm_h256_wd1e4.yml 1e-4
+configs/act1_nse/bench_nse_cudalstm_h1024_wd1e4.yml 1e-4
+configs/act1_nse/bench_nse_cudalstm_h2048_wd1e5.yml 1e-5
+configs/act1_nse/bench_nse_cudalstm_h2048_wd1e4.yml 1e-4
+configs/act1_nse/bench_nse_ealstm_h1024_wd1e5.yml 1e-5
+configs/act1_nse/bench_nse_cudalstm_h1024_wd1e5_s43.yml 1e-5
+configs/act1_nse/bench_nse_cudalstm_h1024_wd1e5_s44.yml 1e-5
+configs/act1_nse/bench_nse_cudalstm_h1024_wd1e5_s45.yml 1e-5

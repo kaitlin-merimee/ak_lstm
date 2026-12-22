@@ -1,0 +1,14 @@
+configs/c3/bench/bench_c3_ealstm_lb730.yml 1e-5
+configs/c3/bench/bench_c3_fconly_h1024_wd1e5_nse_v3.yml 1e-5
+configs/c3/bench/bench_c3_fcstatics_h1024_wd1e5_nse_v3.yml 1e-5
+configs/c3/bench/bench_c3_h1024_wd1e5_nse_v3.yml 1e-5
+configs/c3/ablation/abl_c3_fcstatics_embed.yml 1e-5
+configs/c3/ablation/abl_c3_forecastable.yml 1e-5
+configs/c3/ablation/abl_c3_logq.yml 1e-5
+configs/c3/ablation/abl_c3_nosoil.yml 1e-5
+configs/c3/ablation/abl_c3_nosve.yml 1e-5
+configs/c3/ablation/abl_c3_ptpet.yml 1e-5
+configs/c3/ablation/abl_c3_sqrtq.yml 1e-5
+configs/c3/ablation/abl_c3_statics_embed.yml 1e-5
+configs/c3/lookback/lookback_c3_lb1460.yml 1e-5
+configs/c3/lookback/lookback_c3_lb730.yml 1e-5

@@ -1,0 +1,12 @@
+sub_dataset,n,kept,dropped,keep_rate
+hysets,5850,4007,1843,0.685
+GRDC,3207,1724,1483,0.538
+camelsbr,870,630,240,0.724
+lamah,819,638,181,0.779
+camels,671,547,124,0.815
+camelsgb,670,463,207,0.691
+camelsaus,561,435,126,0.775
+camelscl,392,274,118,0.699
+akmaritime,90,85,5,0.944
+lamahice,70,64,6,0.914
+akinterior,42,42,0,1.0

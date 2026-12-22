@@ -1,0 +1,7 @@
+configs/strat/strat_R_melt.yml 1e-5
+configs/strat/strat_R_rain.yml 1e-5
+configs/strat/strat_R_rand_n1352_for_melt.yml 1e-5
+configs/strat/strat_R_rand_n4029_for_snow.yml 1e-5
+configs/strat/strat_R_rand_n7806_for_rain.yml 1e-5
+configs/strat/strat_R_snow.yml 1e-5
+configs/strat/strat_S9_oracle_signature.yml 1e-5

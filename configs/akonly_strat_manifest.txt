@@ -1,0 +1,5 @@
+sp5f01 /uufs/chpc.utah.edu/common/home/johnsonrc-group2/Meyer/ak_lstm/data/basin_lists/joint/akonly_sp5f01_train.txt /uufs/chpc.utah.edu/common/home/johnsonrc-group2/Meyer/ak_lstm/data/basin_lists/donors_val.txt
+sp5f02 /uufs/chpc.utah.edu/common/home/johnsonrc-group2/Meyer/ak_lstm/data/basin_lists/joint/akonly_sp5f02_train.txt /uufs/chpc.utah.edu/common/home/johnsonrc-group2/Meyer/ak_lstm/data/basin_lists/donors_val.txt
+sp5f03 /uufs/chpc.utah.edu/common/home/johnsonrc-group2/Meyer/ak_lstm/data/basin_lists/joint/akonly_sp5f03_train.txt /uufs/chpc.utah.edu/common/home/johnsonrc-group2/Meyer/ak_lstm/data/basin_lists/donors_val.txt
+sp5f04 /uufs/chpc.utah.edu/common/home/johnsonrc-group2/Meyer/ak_lstm/data/basin_lists/joint/akonly_sp5f04_train.txt /uufs/chpc.utah.edu/common/home/johnsonrc-group2/Meyer/ak_lstm/data/basin_lists/donors_val.txt
+sp5f05 /uufs/chpc.utah.edu/common/home/johnsonrc-group2/Meyer/ak_lstm/data/basin_lists/joint/akonly_sp5f05_train.txt /uufs/chpc.utah.edu/common/home/johnsonrc-group2/Meyer/ak_lstm/data/basin_lists/donors_val.txt

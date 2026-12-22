@@ -28,7 +28,7 @@
   "n_maritime_terminals": 1004,
   "n_total_terminals": 2142,
   "cross_check_huc_membership": 7441,
-  "fabric_source": "/uufs/chpc.utah.edu/common/home/johnsonrc-group1/alaska_spatial/nhm_geospatial_fabric/NHM_19.gpkg",
+  "fabric_source": "/uufs/chpc.utah.edu/common/home/johnsonrc-group2/alaska_spatial/nhm_geospatial_fabric/NHM_19.gpkg",
   "node_selection": "drains to maritime terminal outlet (watershed-integrity preserving)",
   "trans_boundary_note": "includes Canadian headwaters of south-draining rivers (Taku, Stikine, Alsek)"
 }

@@ -1,0 +1,16 @@
+base_run_dir: runs/bench_ealstm_h1024_wd1e5_0507_202802
+finetune_modules:
+  - head
+  - lstm
+learning_rate:
+  0: 1e-05
+epochs: 8
+device: cuda:0
+train_basin_file: configs/folds/spatial5/train_f04.txt
+validation_basin_file: configs/folds/spatial5/val_f04.txt
+test_basin_file: configs/folds/spatial5/test_f04.txt
+validate_every: 1
+save_weights_every: 1
+experiment_name: finetune_ealstm_sp5_f04
+test_start_date: 01/10/2010
+test_end_date: 30/09/2015

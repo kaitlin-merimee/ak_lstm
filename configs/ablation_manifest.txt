@@ -1,0 +1,4 @@
+seq2seq_pln30    {"predict_last_n": 30}
+seq2seq_pln90    {"predict_last_n": 90}
+seq2seq_pln365   {"predict_last_n": 365}
+statics_embed    {"statics_embedding": {"type": "fc", "hiddens": [64], "activation": "tanh", "dropout": 0.0}}

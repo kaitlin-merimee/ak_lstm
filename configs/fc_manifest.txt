@@ -1,0 +1,3 @@
+configs/ablation/abl_fcstatics_embed.yml 1e-5
+configs/bench_fcstatics_h1024_wd1e5_nse_v3.yml 1e-5
+configs/bench_fconly_h1024_wd1e5_nse_v3.yml 1e-5

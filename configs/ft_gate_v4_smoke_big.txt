@@ -1,0 +1,1 @@
+configs/ft_gate_v4/t2_lstm/ft_t2_lstm_lookback_c3_lb1460_2909_184226_spatial5_f01.yml

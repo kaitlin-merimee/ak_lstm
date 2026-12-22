@@ -1,0 +1,5 @@
+akonly_sp5f01 data/basin_lists/joint/akonly_sp5f01_train.txt data/basin_lists/donors_val.txt
+akonly_sp5f02 data/basin_lists/joint/akonly_sp5f02_train.txt data/basin_lists/donors_val.txt
+akonly_sp5f03 data/basin_lists/joint/akonly_sp5f03_train.txt data/basin_lists/donors_val.txt
+akonly_sp5f04 data/basin_lists/joint/akonly_sp5f04_train.txt data/basin_lists/donors_val.txt
+akonly_sp5f05 data/basin_lists/joint/akonly_sp5f05_train.txt data/basin_lists/donors_val.txt

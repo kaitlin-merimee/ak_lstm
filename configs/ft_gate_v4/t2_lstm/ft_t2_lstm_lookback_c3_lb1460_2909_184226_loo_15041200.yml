@@ -1,0 +1,20 @@
+base_run_dir: /uufs/chpc.utah.edu/common/home/johnsonrc-group2/Meyer/ak_lstm/runs/lookback_c3_lb1460_2909_184226
+finetune_modules:
+- head
+- lstm
+learning_rate:
+  0: 1e-05
+epochs: 8
+train_basin_file: configs/folds_v4/loo/train_15041200.txt
+validation_basin_file: configs/folds_v4/loo/val_15041200.txt
+test_basin_file: configs/folds_v4/loo/test_15041200.txt
+validate_every: 8
+save_weights_every: 1
+experiment_name: finetune_lookback_c3_lb1460_2909_184226_t2_lstm_loo_15041200
+train_start_date: 01/10/1981
+train_end_date: 30/09/2010
+validation_start_date: 01/10/1981
+validation_end_date: 30/09/2010
+test_start_date: 01/10/2010
+test_end_date: 30/09/2024
+device: cuda:0

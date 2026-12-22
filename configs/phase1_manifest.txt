@@ -1,0 +1,7 @@
+/uufs/chpc.utah.edu/common/home/johnsonrc-group2/Meyer/ak_lstm/configs/bench_cudalstm_h256_wd1e5.yml 1e-05
+/uufs/chpc.utah.edu/common/home/johnsonrc-group2/Meyer/ak_lstm/configs/bench_cudalstm_h256_wd1e4.yml 0.0001
+/uufs/chpc.utah.edu/common/home/johnsonrc-group2/Meyer/ak_lstm/configs/bench_cudalstm_h1024_wd1e5.yml 1e-05
+/uufs/chpc.utah.edu/common/home/johnsonrc-group2/Meyer/ak_lstm/configs/bench_cudalstm_h1024_wd1e4.yml 0.0001
+/uufs/chpc.utah.edu/common/home/johnsonrc-group2/Meyer/ak_lstm/configs/bench_cudalstm_h2048_wd1e5.yml 1e-05
+/uufs/chpc.utah.edu/common/home/johnsonrc-group2/Meyer/ak_lstm/configs/bench_cudalstm_h2048_wd1e4.yml 0.0001
+/uufs/chpc.utah.edu/common/home/johnsonrc-group2/Meyer/ak_lstm/configs/bench_ealstm_h1024_wd1e5.yml 1e-05

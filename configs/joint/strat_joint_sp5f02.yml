@@ -1,0 +1,90 @@
+head: regression
+output_activation: linear
+initial_forget_bias: 3
+output_dropout: 0.4
+optimizer: Adam
+loss: NSE
+epochs: 20
+max_updates_per_epoch: 25000
+learning_rate:
+  0: 0.00025
+  8: 0.0001
+  15: 5.0e-05
+batch_size: 256
+clip_gradient_norm: 1.0
+seq_length: 365
+predict_last_n: 1
+validate_every: 1
+validate_n_random_basins: 256
+cache_validation_data: false
+metrics:
+  - NSE
+  - MSE
+  - KGE
+  - Alpha-NSE
+  - Beta-NSE
+device: cuda:0
+num_workers: 8
+seed: 42
+dataset: caravan
+data_dir: /uufs/chpc.utah.edu/common/home/johnsonrc-group2/CARAVAN/caravan_unified
+train_basin_file: data/basin_lists/joint/joint_sp5f02_train.txt
+validation_basin_file: data/basin_lists/donors_val.txt
+test_basin_file: /uufs/chpc.utah.edu/common/home/johnsonrc-group2/Meyer/ak_lstm/data/basin_lists/joint/joint_sp5f02_test.txt
+train_start_date: 01/10/1981
+train_end_date: 30/09/2010
+validation_start_date: 01/10/2010
+validation_end_date: 30/09/2015
+test_start_date: 01/10/1981
+test_end_date: 30/09/2015
+dynamic_inputs:
+  - total_precipitation_sum
+  - temperature_2m_min
+  - temperature_2m_max
+  - temperature_2m_mean
+  - dewpoint_temperature_2m_mean
+  - surface_net_solar_radiation_mean
+  - surface_net_thermal_radiation_mean
+  - u_component_of_wind_10m_mean
+  - v_component_of_wind_10m_mean
+  - surface_pressure_mean
+  - snow_depth_water_equivalent_mean
+  - volumetric_soil_water_layer_1_mean
+  - volumetric_soil_water_layer_2_mean
+  - volumetric_soil_water_layer_3_mean
+  - volumetric_soil_water_layer_4_mean
+  - potential_evaporation_sum_ERA5_LAND
+static_attributes:
+  - ele_mt_sav
+  - slp_dg_sav
+  - cly_pc_sav
+  - snd_pc_sav
+  - slt_pc_sav
+  - soc_th_sav
+  - kar_pc_sse
+  - for_pc_sse
+  - crp_pc_sse
+  - urb_pc_sse
+  - lka_pc_sse
+  - inu_pc_slt
+  - gla_pc_sse
+  - prm_pc_sse
+  - snw_pc_syr
+  - gwt_cm_sav
+  - pre_mm_syr
+  - pet_mm_syr
+  - ari_ix_sav
+  - cmi_ix_syr
+  - tmp_dc_syr
+  - run_mm_syr
+  - swc_pc_syr
+target_variables:
+  - streamflow
+clip_targets_to_zero:
+  - streamflow
+save_weights_every: 1
+experiment_name: joint_sp5f02
+model: cudalstm
+hidden_size: 1024
+run_dir: /uufs/chpc.utah.edu/common/home/johnsonrc-group2/Meyer/ak_lstm/runs
+allow_subsequent_nan_losses: 5

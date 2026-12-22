@@ -1,0 +1,92 @@
+allow_subsequent_nan_losses: 5
+batch_size: 256
+cache_validation_data: false
+clip_gradient_norm: 1.0
+clip_targets_to_zero:
+- streamflow
+commit_hash: null
+data_dir: /uufs/chpc.utah.edu/common/home/johnsonrc-group2/CARAVAN/caravan_unified
+dataset: caravan
+device: cuda:0
+dynamic_inputs:
+- total_precipitation_sum
+- temperature_2m_min
+- temperature_2m_max
+- temperature_2m_mean
+- dewpoint_temperature_2m_mean
+- surface_net_solar_radiation_mean
+- surface_net_thermal_radiation_mean
+- u_component_of_wind_10m_mean
+- v_component_of_wind_10m_mean
+- surface_pressure_mean
+- potential_evaporation_sum_ERA5_LAND
+epochs: 20
+experiment_name: akonly_v4_fcast_s44_sp5_f05
+head: regression
+hidden_size: 1024
+initial_forget_bias: 3
+learning_rate:
+  0: 0.00025
+  8: 0.0001
+  15: 5.0e-05
+loss: NSE
+max_updates_per_epoch: 25000
+metrics:
+- NSE
+- MSE
+- KGE
+- Alpha-NSE
+- Beta-NSE
+model: cudalstm
+num_workers: 8
+number_of_basins: 8823
+optimizer: Adam
+output_activation: linear
+output_dropout: 0.4
+package_version: 1.13.0
+predict_last_n: 1
+save_weights_every: 1
+seed: 44
+seq_length: 365
+static_attributes:
+- ele_mt_sav
+- slp_dg_sav
+- cly_pc_sav
+- snd_pc_sav
+- slt_pc_sav
+- soc_th_sav
+- kar_pc_sse
+- for_pc_sse
+- urb_pc_sse
+- lka_pc_sse
+- inu_pc_slt
+- gla_pc_sse
+- prm_pc_sse
+- snw_pc_syr
+- gwt_cm_sav
+- pre_mm_syr
+- pet_mm_syr
+- ari_ix_sav
+- cmi_ix_syr
+- tmp_dc_syr
+- run_mm_syr
+- swc_pc_syr
+statics_embedding:
+  type: fc
+  hiddens:
+  - 64
+  activation: tanh
+  dropout: 0.0
+target_variables:
+- streamflow
+test_basin_file: configs/folds_v4/spatial5/test_f05.txt
+test_end_date: 30/09/2015
+test_start_date: 01/10/1981
+train_basin_file: configs/folds_v4/spatial5/train_f05.txt
+train_end_date: 30/09/2010
+train_start_date: 01/10/1981
+validate_every: 1
+validate_n_random_basins: 256
+validation_basin_file: configs/folds_v4/spatial5/train_f05.txt
+validation_end_date: 30/09/2015
+validation_start_date: 01/10/2010

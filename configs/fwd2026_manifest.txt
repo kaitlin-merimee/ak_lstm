@@ -1,0 +1,8 @@
+runs/fwd2026_temporal_nse_v3
+runs/fwd2026_ftloo_15200280
+runs/fwd2026_ftloo_15258000
+runs/fwd2026_ftloo_15266300
+runs/fwd2026_ftloo_15281000
+runs/fwd2026_ftloo_15052500
+runs/fwd2026_ftloo_15056560
+runs/fwd2026_ftloo_15056210

@@ -1,0 +1,68 @@
+Resolved paths:
+  assign     /uufs/chpc.utah.edu/common/home/johnsonrc-group2/Meyer/ak_lstm/data/protocol/basin_assignments_v3b.csv
+  area_qc    /uufs/chpc.utah.edu/common/home/johnsonrc-group2/Meyer/ak_lstm/data/spatial/gauge_area_qc.parquet
+  spine      /uufs/chpc.utah.edu/common/home/johnsonrc-group2/Meyer/ak_lstm/data/spatial/nhm_upstream_accumulation.parquet
+  core_cats  /uufs/chpc.utah.edu/common/home/johnsonrc-group2/Meyer/ak_lstm/data/spatial/core_domain_catchments.gpkg
+  inv        /uufs/chpc.utah.edu/common/home/johnsonrc-group2/Meyer/ak_lstm/data/spatial/gauge_inventory_combined.gpkg
+  interior   /uufs/chpc.utah.edu/common/home/johnsonrc-group2/Meyer/ak_lstm/data/spatial/interior_donor_inventory.parquet
+  fabric     /uufs/chpc.utah.edu/common/home/johnsonrc-group2/alaska_spatial/nhm_geospatial_fabric/NHM_19.gpkg
+  atlas      /uufs/chpc.utah.edu/common/home/johnsonrc-group2/alaska_spatial/BasinATLAS_v10_lev12_AK.gpkg
+  por_csv    /uufs/chpc.utah.edu/common/home/johnsonrc-group2/alaska_spatial/usgs_gages_period_of_record.csv
+
+=== basin_assignments: 93 rows x 32 cols
+basin_id[object], usgs_site_no[object], station_nm[object], lat[float64], lon[float64], seg_id[int64], nhm_area_km2[float64], nwis_area_km2[float64], pct_diff[float64], area_qc_flag[object], eval_status[object], exclusion_reason[object], regime[object], subregime[object], regime_source[object], regime_low_confidence[object], n_obs_all[int64], n_obs_ow[int64], n_obs_train[int64], ft_train_eligible[bool], tier2_record_10yr[bool], scored_all[bool], scored_ow[bool], river_system[float64], river_system_name[object], Kfold_group[float64], TVT_Flag_basinwise_fold1[object], TVT_Flag_basinwise_fold2[object], TVT_Flag_basinwise_fold3[object], TVT_Flag_basinwise_fold4[object], TVT_Flag_basinwise_fold5[object], unseen[object]
+              basin_id usgs_site_no                     station_nm       lat        lon  seg_id  nhm_area_km2  nwis_area_km2   pct_diff      area_qc_flag eval_status                              exclusion_reason regime subregime regime_source regime_low_confidence  n_obs_all  n_obs_ow  n_obs_train  ft_train_eligible  tier2_record_10yr  scored_all  scored_ow  river_system river_system_name  Kfold_group TVT_Flag_basinwise_fold1 TVT_Flag_basinwise_fold2 TVT_Flag_basinwise_fold3 TVT_Flag_basinwise_fold4 TVT_Flag_basinwise_fold5 unseen
+0  akmaritime_15011880     15011880         KETA R NR KETCHIKAN AK  55.35083 -130.45333   31619    213.623679     198.652080   7.536594             clean    excluded  no_data_in_scoring_window (record ends 1984)    NaN       NaN           NaN                   NaN          0         0         1096              False              False       False      False           NaN               NaN          NaN                      NaN                      NaN                      NaN                      NaN                      NaN    NaN
+1  akmaritime_15019990     15019990  TYEE LK OUTLET NR WRANGELL AK  56.20250 -131.50917   31249     53.014883      37.813825  40.199737  flag_delineation    excluded    regulated_hydropower_diversion (Tyee Lake)    NaN       NaN           NaN                   NaN       4690      2764         6696              False              False       False      False           NaN               NaN          NaN                      NaN                      NaN                      NaN                      NaN                      NaN    NaN
+
+=== gauge_area_qc: 110 rows x 16 cols
+node_type[object], usgs_site_no[object], nws_lid[object], seg_id[int64], has_discharge[bool], has_stage[bool], station_nm[object], drain_area_va[float64], record_years[float64], is_active_2026[object], geometry[object], nhm_area_km2[float64], nwis_area_km2[float64], pct_diff[float64], area_qc_flag[object], eval_exclude[bool]
+        node_type usgs_site_no nws_lid  seg_id  has_discharge  has_stage                             station_nm  drain_area_va  record_years is_active_2026                                                               geometry  nhm_area_km2  nwis_area_km2  pct_diff area_qc_flag  eval_exclude
+0  usgs_discharge     15292000    <NA>   16744           True      False             SUSITNA R AT GOLD CREEK AK         6130.0     76.840520           True             b'\x01\x01\x00\x00\x00\xb7\xd2k\x9bvu\nA\xfeY\x1cti\xbe5A'  15874.633836    15876.62644 -0.012551        clean         False
+1  usgs_discharge     15291700    <NA>   16765           True      False  SUSITNA R AB TSUSENA C NR CHULITNA AK         5160.0      5.013005          False  b'\x01\x01\x00\x00\x00\xe4\x9b\xd0\xbcu\xe9\x10A\xeb\x8c\x106X\xf65A'  13283.633895    13364.33808 -0.603877        clean         False
+
+=== spine: 7580 rows x 7 cols
+seg_id[int32], to_segment[float64], local_area_km2[float64], upstream_area_km2[float64], n_upstream[int64], drains_maritime[bool], terminal[float64]
+     seg_id  to_segment  local_area_km2  upstream_area_km2  n_upstream  drains_maritime  terminal
+554     555         0.0      131.306088         131.306088           1             True     555.0
+589     590         0.0       88.202634          88.202634           1             True     590.0
+
+=== interior_donor_inventory: 108 rows x 6 cols
+site_no[object], station_nm[object], seg_id[Int64], upstream_area_km2[float64], n_upstream[int64], source[object]
+    site_no                              station_nm  seg_id  upstream_area_km2  n_upstream           source
+0  15803000                   MEADE R AT ATKASUK AK     680        4564.338919          66  bucket1_nhm_poi
+1  15955000  CANNING R AB STAINES R NR DEADHORSE AK     824        5091.759555         112  bucket1_nhm_poi
+
+=== usgs_gages_period_of_record.csv: 335 rows x 13 cols
+StationID[int64], Site_Name[object], Agency[object], huc10[int64], basin_name[object], begin_date[object], end_date[object], record_count[int64], record_years[float64], start_year[int64], end_year[int64], is_longterm[bool], is_recent[bool]
+   StationID             Site_Name Agency       huc10                          basin_name                 begin_date                   end_date  record_count  record_years  start_year  end_year  is_longterm  is_recent
+0   15008000  SALMON R NR HYDER AK   USGS  1901010601                        Salmon River  1963-08-01 00:00:00+00:00  2025-12-31 00:00:00+00:00          9649     62.417522        1963      2025         True       True
+1   15009000   SOULE R NR HYDER AK   USGS  1901010604  Davis River-Frontal Portland Canal  2007-08-01 00:00:00+00:00  2016-12-31 00:00:00+00:00          3440      9.418207        2007      2016        False      False
+
+=== core_cats / layer 'core_domain_catchments' (Polygon): 7434 features, crs=EPSG:3338
+cat_id[int32], areasqkm[float64]
+
+=== inv / layer 'gauge_inventory_combined' (Point): 143 features, crs=EPSG:3338
+node_type[object], usgs_site_no[object], nws_lid[object], seg_id[int64], has_discharge[bool], has_stage[bool], station_nm[object], drain_area_va[float64], record_years[float64], is_active_2026[object]
+value_counts(node_type):
+node_type
+usgs_discharge       105
+igage_stage           32
+linked_usgs_igage      6
+
+=== fabric / layer 'nsegment' (MultiLineString): 32912 features, crs=EPSG:3338
+seg_id[int32], to_segment[float64], lengthkm[float64]
+
+=== fabric / layer 'catchment' (Polygon): 32254 features, crs=EPSG:3338
+cat_id[int32], areasqkm[float64]
+
+=== fabric / layer 'nhru' (MultiPolygon): 61595 features, crs=EPSG:3338
+hru_id[int32], hru_segment[int32], areasqkm[float64]
+
+=== fabric / layer 'poi' (Point): 32908 features, crs=EPSG:3338
+comid[object], type_huc12[object], type_gages[object], type_wbin[object], type_wbout[object], type_conf[float64], type_term[float64], type_elev[float64], type_con[float64], segment_id[int32], gage_source[object]
+
+=== atlas / layer 'BasinATLAS_v10_lev12_AK' (MultiPolygon): 19465 features, crs=EPSG:4326
+HYBAS_ID[float64], NEXT_DOWN[float64], NEXT_SINK[float64], MAIN_BAS[float64], DIST_SINK[float64], DIST_MAIN[float64], SUB_AREA[float64], UP_AREA[float64], PFAF_ID[float64], ENDO[int32], COAST[int32], ORDER_[int32], SORT[float64], dis_m3_pyr[float32], dis_m3_pmn[float32], dis_m3_pmx[float32], run_mm_syr[int16], inu_pc_smn[int16], inu_pc_umn[int16], inu_pc_smx[int16], inu_pc_umx[int16], inu_pc_slt[int16], inu_pc_ult[int16], lka_pc_sse[int16], lka_pc_use[int16], lkv_mc_usu[int32], rev_mc_usu[int32], dor_pc_pva[int16], ria_ha_ssu[float32], ria_ha_usu[float32], riv_tc_ssu[float32], riv_tc_usu[float32], gwt_cm_sav[int16], ele_mt_sav[int16], ele_mt_uav[int16], ele_mt_smn[int16], ele_mt_smx[int16], slp_dg_sav[int16], slp_dg_uav[int16], sgr_dk_sav[int16], clz_cl_smj[int16], cls_cl_smj[int16], tmp_dc_syr[int16], tmp_dc_uyr[int16], tmp_dc_smn[int16], tmp_dc_smx[int16], tmp_dc_s01[int16], tmp_dc_s02[int16], tmp_dc_s03[int16], tmp_dc_s04[int16], tmp_dc_s05[int16], tmp_dc_s06[int16], tmp_dc_s07[int16], tmp_dc_s08[int16], tmp_dc_s09[int16], tmp_dc_s10[int16], tmp_dc_s11[int16], tmp_dc_s12[int16], pre_mm_syr[int16], pre_mm_uyr[int16], pre_mm_s01[int16], pre_mm_s02[int16], pre_mm_s03[int16], pre_mm_s04[int16], pre_mm_s05[int16], pre_mm_s06[int16], pre_mm_s07[int16], pre_mm_s08[int16], pre_mm_s09[int16], pre_mm_s10[int16], pre_mm_s11[int16], pre_mm_s12[int16], pet_mm_syr[int16], pet_mm_uyr[int16], pet_mm_s01[int16], pet_mm_s02[int16], pet_mm_s03[int16], pet_mm_s04[int16], pet_mm_s05[int16], pet_mm_s06[int16], pet_mm_s07[int16], pet_mm_s08[int16], pet_mm_s09[int16], pet_mm_s10[int16], pet_mm_s11[int16], pet_mm_s12[int16], aet_mm_syr[int16], aet_mm_uyr[int16], aet_mm_s01[int16], aet_mm_s02[int16], aet_mm_s03[int16], aet_mm_s04[int16], aet_mm_s05[int16], aet_mm_s06[int16], aet_mm_s07[int16], aet_mm_s08[int16], aet_mm_s09[int16], aet_mm_s10[int16], aet_mm_s11[int16], aet_mm_s12[int16], ari_ix_sav[int16], ari_ix_uav[int16], cmi_ix_syr[int16], cmi_ix_uyr[int16], cmi_ix_s01[int16], cmi_ix_s02[int16], cmi_ix_s03[int16], cmi_ix_s04[int16], cmi_ix_s05[int16], cmi_ix_s06[int16], cmi_ix_s07[int16], cmi_ix_s08[int16], cmi_ix_s09[int16], cmi_ix_s10[int16], cmi_ix_s11[int16], cmi_ix_s12[int16], snw_pc_syr[int16], snw_pc_uyr[int16], snw_pc_smx[int16], snw_pc_s01[int16], snw_pc_s02[int16], snw_pc_s03[int16], snw_pc_s04[int16], snw_pc_s05[int16], snw_pc_s06[int16], snw_pc_s07[int16], snw_pc_s08[int16], snw_pc_s09[int16], snw_pc_s10[int16], snw_pc_s11[int16], snw_pc_s12[int16], glc_cl_smj[int16], glc_pc_s01[int16], glc_pc_s02[int16], glc_pc_s03[int16], glc_pc_s04[int16], glc_pc_s05[int16], glc_pc_s06[int16], glc_pc_s07[int16], glc_pc_s08[int16], glc_pc_s09[int16], glc_pc_s10[int16], glc_pc_s11[int16], glc_pc_s12[int16], glc_pc_s13[int16], glc_pc_s14[int16], glc_pc_s15[int16], glc_pc_s16[int16], glc_pc_s17[int16], glc_pc_s18[int16], glc_pc_s19[int16], glc_pc_s20[int16], glc_pc_s21[int16], glc_pc_s22[int16], glc_pc_u01[int16], glc_pc_u02[int16], glc_pc_u03[int16], glc_pc_u04[int16], glc_pc_u05[int16], glc_pc_u06[int16], glc_pc_u07[int16], glc_pc_u08[int16], glc_pc_u09[int16], glc_pc_u10[int16], glc_pc_u11[int16], glc_pc_u12[int16], glc_pc_u13[int16], glc_pc_u14[int16], glc_pc_u15[int16], glc_pc_u16[int16], glc_pc_u17[int16], glc_pc_u18[int16], glc_pc_u19[int16], glc_pc_u20[int16], glc_pc_u21[int16], glc_pc_u22[int16], pnv_cl_smj[int16], pnv_pc_s01[int16], pnv_pc_s02[int16], pnv_pc_s03[int16], pnv_pc_s04[int16], pnv_pc_s05[int16], pnv_pc_s06[int16], pnv_pc_s07[int16], pnv_pc_s08[int16], pnv_pc_s09[int16], pnv_pc_s10[int16], pnv_pc_s11[int16], pnv_pc_s12[int16], pnv_pc_s13[int16], pnv_pc_s14[int16], pnv_pc_s15[int16], pnv_pc_u01[int16], pnv_pc_u02[int16], pnv_pc_u03[int16], pnv_pc_u04[int16], pnv_pc_u05[int16], pnv_pc_u06[int16], pnv_pc_u07[int16], pnv_pc_u08[int16], pnv_pc_u09[int16], pnv_pc_u10[int16], pnv_pc_u11[int16], pnv_pc_u12[int16], pnv_pc_u13[int16], pnv_pc_u14[int16], pnv_pc_u15[int16], wet_cl_smj[int16], wet_pc_sg1[int16], wet_pc_ug1[int16], wet_pc_sg2[int16], wet_pc_ug2[int16], wet_pc_s01[int16], wet_pc_s02[int16], wet_pc_s03[int16], wet_pc_s04[int16], wet_pc_s05[int16], wet_pc_s06[int16], wet_pc_s07[int16], wet_pc_s08[int16], wet_pc_s09[int16], wet_pc_u01[int16], wet_pc_u02[int16], wet_pc_u03[int16], wet_pc_u04[int16], wet_pc_u05[int16], wet_pc_u06[int16], wet_pc_u07[int16], wet_pc_u08[int16], wet_pc_u09[int16], for_pc_sse[int16], for_pc_use[int16], crp_pc_sse[int16], crp_pc_use[int16], pst_pc_sse[int16], pst_pc_use[int16], ire_pc_sse[int16], ire_pc_use[int16], gla_pc_sse[int16], gla_pc_use[int16], prm_pc_sse[int16], prm_pc_use[int16], pac_pc_sse[int16], pac_pc_use[int16], tbi_cl_smj[int16], tec_cl_smj[int16], fmh_cl_smj[int16], fec_cl_smj[int16], cly_pc_sav[int16], cly_pc_uav[int16], slt_pc_sav[int16], slt_pc_uav[int16], snd_pc_sav[int16], snd_pc_uav[int16], soc_th_sav[int16], soc_th_uav[int16], swc_pc_syr[int16], swc_pc_uyr[int16], swc_pc_s01[int16], swc_pc_s02[int16], swc_pc_s03[int16], swc_pc_s04[int16], swc_pc_s05[int16], swc_pc_s06[int16], swc_pc_s07[int16], swc_pc_s08[int16], swc_pc_s09[int16], swc_pc_s10[int16], swc_pc_s11[int16], swc_pc_s12[int16], lit_cl_smj[int16], kar_pc_sse[int16], kar_pc_use[int16], ero_kh_sav[int32], ero_kh_uav[int32], pop_ct_ssu[float32], pop_ct_usu[float32], ppd_pk_sav[float32], ppd_pk_uav[float32], urb_pc_sse[int16], urb_pc_use[int16], nli_ix_sav[int16], nli_ix_uav[int16], rdd_mk_sav[int32], rdd_mk_uav[int32], hft_ix_s93[int16], hft_ix_u93[int16], hft_ix_s09[int16], hft_ix_u09[int16], gad_id_smj[int16], gdp_ud_sav[int32], gdp_ud_ssu[float32], gdp_ud_usu[float32], hdi_ix_sav[int16], Shape_Length[float64], Shape_Area[float64]
+
+Caravan hydroatlas attribute files found: NONE (set AKH_CARAVAN=/path/to/caravan_unified)

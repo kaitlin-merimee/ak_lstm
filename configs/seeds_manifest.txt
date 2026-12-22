@@ -1,0 +1,4 @@
+configs/lookback/lookback_nse_v3_lb730_s43.yml 1e-5
+configs/lookback/lookback_nse_v3_lb730_s44.yml 1e-5
+configs/strat/strat_R_melt_s43.yml 1e-5
+configs/strat/strat_R_melt_s44.yml 1e-5

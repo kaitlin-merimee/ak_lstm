@@ -1,0 +1,12 @@
+base_run_dir: /uufs/chpc.utah.edu/common/home/johnsonrc-group2/Meyer/ak_lstm/runs/abl_c2_nosoil_1009_184948
+finetune_modules:
+  - head
+learning_rate:
+  0: 1e-05
+epochs: 8
+train_basin_file: /uufs/chpc.utah.edu/common/home/johnsonrc-group2/Meyer/ak_lstm/configs/folds/loo/train_15294450.txt
+validation_basin_file: /uufs/chpc.utah.edu/common/home/johnsonrc-group2/Meyer/ak_lstm/configs/folds/loo/val_15294450.txt
+test_basin_file: /uufs/chpc.utah.edu/common/home/johnsonrc-group2/Meyer/ak_lstm/configs/folds/loo/test_15294450.txt
+validate_every: 1
+save_weights_every: 1
+experiment_name: finetune_abl_c2_nosoil_1009_184948_t1_head_loo_15294450

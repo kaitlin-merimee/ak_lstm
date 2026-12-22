@@ -1,0 +1,14 @@
+base_run_dir: /uufs/chpc.utah.edu/common/home/johnsonrc-group2/Meyer/ak_lstm/runs/abl_c2_fcstatics_embed_1209_211543
+finetune_modules:
+  - head
+  - lstm
+  - embedding_net
+learning_rate:
+  0: 1e-05
+epochs: 8
+train_basin_file: /uufs/chpc.utah.edu/common/home/johnsonrc-group2/Meyer/ak_lstm/configs/folds/loo/train_15056100.txt
+validation_basin_file: /uufs/chpc.utah.edu/common/home/johnsonrc-group2/Meyer/ak_lstm/configs/folds/loo/val_15056100.txt
+test_basin_file: /uufs/chpc.utah.edu/common/home/johnsonrc-group2/Meyer/ak_lstm/configs/folds/loo/test_15056100.txt
+validate_every: 1
+save_weights_every: 1
+experiment_name: finetune_abl_c2_fcstatics_embed_1209_211543_t3_full_loo_15056100

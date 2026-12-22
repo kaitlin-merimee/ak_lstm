@@ -1,0 +1,5 @@
+configs/lookback/lookback_nse_v3_lb7.yml 1e-5
+configs/lookback/lookback_nse_v3_lb14.yml 1e-5
+configs/lookback/lookback_nse_v3_lb60.yml 1e-5
+configs/lookback/lookback_nse_v3_lb180.yml 1e-5
+configs/lookback/lookback_nse_v3_lb730.yml 1e-5

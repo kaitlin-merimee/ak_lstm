@@ -1,0 +1,2 @@
+configs/temporal/temporal_nse_v3.yml 1e-5
+configs/temporal/temporal_R_melt.yml 1e-5

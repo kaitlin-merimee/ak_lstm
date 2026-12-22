@@ -1,0 +1,2 @@
+/uufs/chpc.utah.edu/common/home/johnsonrc-group2/Meyer/ak_lstm/configs/bench_cudalstm_h1024_wd1e5_nse_v3.yml 1e-5
+/uufs/chpc.utah.edu/common/home/johnsonrc-group2/Meyer/ak_lstm/configs/bench_cudalstm_h1024_wd1e5_hub_v3.yml 1e-5 --huber-delta 1.0

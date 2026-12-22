@@ -1,0 +1,16 @@
+base_run_dir: runs/abl_statics_embed_2507_002316
+finetune_modules:
+  - head
+  - lstm
+learning_rate:
+  0: 2e-6
+epochs: 8
+device: cuda:0
+train_basin_file: configs/folds/loo/train_15266300.txt
+validation_basin_file: configs/folds/loo/val_15266300.txt
+test_basin_file: configs/folds/loo/test_15266300.txt
+validate_every: 1
+save_weights_every: 1
+experiment_name: finetune_statics_embed_loo_15266300_lr2e6
+test_start_date: 01/10/2010
+test_end_date: 30/09/2015

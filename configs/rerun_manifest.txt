@@ -1,0 +1,2 @@
+configs/strat/strat_R_melt.yml 1e-5
+configs/ablation/abl_seq2seq_pln30.yml 1e-5

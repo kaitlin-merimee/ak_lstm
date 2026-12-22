@@ -1,0 +1,4 @@
+dor_pc_pva < 5.0
+ire_pc_sse < 2.0
+missing attributes: kept (n=0)
+source: data/basin_lists/*_clean.txt (generation 2, leakage-filtered)

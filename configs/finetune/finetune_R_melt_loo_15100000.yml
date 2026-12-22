@@ -1,0 +1,16 @@
+base_run_dir: runs/strat_R_melt_2507_002315
+finetune_modules:
+  - head
+  - lstm
+learning_rate:
+  0: 1e-05
+epochs: 8
+device: cuda:0
+train_basin_file: configs/folds/loo/train_15100000.txt
+validation_basin_file: configs/folds/loo/val_15100000.txt
+test_basin_file: configs/folds/loo/test_15100000.txt
+validate_every: 1
+save_weights_every: 1
+experiment_name: finetune_R_melt_loo_15100000
+test_start_date: 01/10/2010
+test_end_date: 30/09/2015

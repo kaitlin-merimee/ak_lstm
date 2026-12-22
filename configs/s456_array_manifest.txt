@@ -1,0 +1,6 @@
+configs/s456/strat_S4_kmeans_cluster.yml 1e-5
+configs/s456/strat_S5_euclidean_topN.yml 1e-5
+configs/s456/strat_S6_mahalanobis_topN.yml 1e-5
+configs/s456/strat_S_rand_n3260_for_euclidean.yml 1e-5
+configs/s456/strat_S_rand_n4438_for_mahalanobis.yml 1e-5
+configs/s456/strat_S_rand_n5231_for_kmeans.yml 1e-5

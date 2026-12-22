@@ -1,0 +1,13 @@
+base_run_dir: /uufs/chpc.utah.edu/common/home/johnsonrc-group2/Meyer/ak_lstm/runs/bench_cudalstm_h1024_wd1e5_nse_v3_1707_172539
+finetune_modules:
+  - head
+  - lstm
+learning_rate:
+  0: 1e-05
+epochs: 8
+train_basin_file: /uufs/chpc.utah.edu/common/home/johnsonrc-group2/Meyer/ak_lstm/configs/folds/loo/train_15274600.txt
+validation_basin_file: /uufs/chpc.utah.edu/common/home/johnsonrc-group2/Meyer/ak_lstm/configs/folds/loo/val_15274600.txt
+test_basin_file: /uufs/chpc.utah.edu/common/home/johnsonrc-group2/Meyer/ak_lstm/configs/folds/loo/test_15274600.txt
+validate_every: 1
+save_weights_every: 1
+experiment_name: finetune_nse_v3_sweepa_lr1e5_ep8_full_15274600

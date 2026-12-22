@@ -1,0 +1,11 @@
+configs/c2/ablation/abl_c2_forecastable.yml 1e-5
+configs/c2/ablation/abl_c2_logq.yml 1e-5
+configs/c2/ablation/abl_c2_nosoil.yml 1e-5
+configs/c2/ablation/abl_c2_nosve.yml 1e-5
+configs/c2/ablation/abl_c2_ptpet.yml 1e-5
+configs/c2/ablation/abl_c2_sqrtq.yml 1e-5
+configs/c2/bench/bench_c2_ealstm_lb730.yml 1e-5
+configs/c2/bench/bench_c2_h1024_wd1e5_hub_v3.yml 1e-5
+configs/c2/bench/bench_c2_h1024_wd1e5_nse_v3.yml 1e-5
+configs/c2/lookback/lookback_c2_lb1460.yml 1e-5
+configs/c2/lookback/lookback_c2_lb730.yml 1e-5

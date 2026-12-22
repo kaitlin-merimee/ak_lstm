@@ -1,0 +1,13 @@
+base_run_dir: /uufs/chpc.utah.edu/common/home/johnsonrc-group2/Meyer/ak_lstm/runs/abl_c2_ptpet_1109_024921
+finetune_modules:
+  - head
+  - lstm
+learning_rate:
+  0: 1e-05
+epochs: 8
+train_basin_file: /uufs/chpc.utah.edu/common/home/johnsonrc-group2/Meyer/ak_lstm/configs/folds/loo/train_15050000.txt
+validation_basin_file: /uufs/chpc.utah.edu/common/home/johnsonrc-group2/Meyer/ak_lstm/configs/folds/loo/val_15050000.txt
+test_basin_file: /uufs/chpc.utah.edu/common/home/johnsonrc-group2/Meyer/ak_lstm/configs/folds/loo/test_15050000.txt
+validate_every: 1
+save_weights_every: 1
+experiment_name: finetune_abl_c2_ptpet_1109_024921_t2_lstm_loo_15050000
